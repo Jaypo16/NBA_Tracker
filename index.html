@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basketball Stat Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Basketball Stat Tracker</h1>
+    <p>Track players, points, rebounds, assists, and more.</p>
+  </header>
+
+  <main>
+
+    <!-- Add Player Section -->
+    <section class="card">
+      <h2>Add Player Stats</h2>
+
+      <form id="statForm">
+
+        <input
+          type="text"
+          id="playerName"
+          placeholder="Player Name"
+          required
+        />
+
+        <input
+          type="number"
+          id="points"
+          placeholder="Points"
+          min="0"
+        />
+
+        <input
+          type="number"
+          id="rebounds"
+          placeholder="Rebounds"
+          min="0"
+        />
+
+        <input
+          type="number"
+          id="assists"
+          placeholder="Assists"
+          min="0"
+        />
+
+        <input
+          type="number"
+          id="steals"
+          placeholder="Steals"
+          min="0"
+        />
+
+        <input
+          type="number"
+          id="blocks"
+          placeholder="Blocks"
+          min="0"
+        />
+
+        <button type="submit">
+          Add Stats
+        </button>
+
+      </form>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="card">
+
+      <h2>Player Stats</h2>
+
+      <!-- NBA Lookup -->
+      <h3>NBA Player Lookup</h3>
+
+      <input
+        type="text"
+        id="nbaSearch"
+        placeholder="Search NBA player..."
+      />
+
+      <div id="nbaResult"></div>
+
+      <br><br>
+
+      <!-- Search Added Players -->
+      <input
+        type="text"
+        id="searchPlayer"
+        placeholder="Search your added players..."
+      />
+
+      <br><br>
+
+      <!-- Stats Table -->
+      <table>
+
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th>PTS</th>
+            <th>REB</th>
+            <th>AST</th>
+            <th>STL</th>
+            <th>BLK</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+
+        <tbody id="statsTable">
+          <!-- JavaScript adds rows here -->
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  <script src="playersData.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
